@@ -1,0 +1,1 @@
+# Sin dependencias para el ejemplo. Añade las de tu proyecto Django aquí.
